@@ -57,14 +57,12 @@ Autonomy is a claim about what happens when nobody is watching. These are the co
 When something I depend on is broken, the fix goes back to the project. This list is rebuilt weekly from GitHub search by [`scripts/upstream-ledger.mjs`](scripts/upstream-ledger.mjs). It shows merged and open pull requests only.
 
 <!-- upstream-ledger:start -->
-2 merged and 6 open across 6 projects in the last 12 months.
+2 merged and 4 open across 4 projects in the last 12 months.
 
 | Project | Pull request | Status |
 | --- | --- | --- |
 | [batocera-linux/batocera.linux](https://github.com/batocera-linux/batocera.linux) | [#16444](https://github.com/batocera-linux/batocera.linux/pull/16444) rk3568: restore the Rockchip GMAC (stmmac) driver in the kernel config | merged 2026-09-12 |
 | [batocera-linux/batocera.linux](https://github.com/batocera-linux/batocera.linux) | [#16445](https://github.com/batocera-linux/batocera.linux/pull/16445) rk3568: fix ODROID-M1S Ethernet by naming the RTL8211F by PHY ID | merged 2026-09-12 |
-| [Clownacy/clown68000](https://github.com/Clownacy/clown68000) | [#5](https://github.com/Clownacy/clown68000/pull/5) Give ADDQ and SUBQ a defined source address mode | open since 2026-10-08 |
-| [Clownacy/clownmdemu-libretro](https://github.com/Clownacy/clownmdemu-libretro) | [#2](https://github.com/Clownacy/clownmdemu-libretro/pull/2) Export only the libretro API from the unix build | open since 2026-10-08 |
 | [libretro/supafaust](https://github.com/libretro/supafaust) | [#35](https://github.com/libretro/supafaust/pull/35) libretro: expose work RAM as RETRO_MEMORY_SYSTEM_RAM | open since 2026-10-08 |
 | [libretro/supafaust](https://github.com/libretro/supafaust) | [#36](https://github.com/libretro/supafaust/pull/36) libretro: accept every cheat format, and apply RAM-write cheats | open since 2026-10-08 |
 | [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | [#128](https://github.com/anthropics/claude-code-security-review/pull/128) fix: use configured model in validate_api_access instead of retired claude-3-5-haiku | open since 2026-08-29 |
