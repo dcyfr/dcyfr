@@ -57,7 +57,7 @@ Autonomy is a claim about what happens when nobody is watching. These are the co
 When something I depend on is broken, the fix goes back to the project. This list is rebuilt weekly from GitHub search by [`scripts/upstream-ledger.mjs`](scripts/upstream-ledger.mjs). It shows merged and open pull requests only.
 
 <!-- upstream-ledger:start -->
-2 merged and 4 open across 4 projects in the last 12 months.
+2 merged and 3 open across 3 projects in the last 12 months.
 
 | Project | Pull request | Status |
 | --- | --- | --- |
@@ -66,7 +66,6 @@ When something I depend on is broken, the fix goes back to the project. This lis
 | [libretro/supafaust](https://github.com/libretro/supafaust) | [#35](https://github.com/libretro/supafaust/pull/35) libretro: expose work RAM as RETRO_MEMORY_SYSTEM_RAM | open since 2026-10-08 |
 | [libretro/supafaust](https://github.com/libretro/supafaust) | [#36](https://github.com/libretro/supafaust/pull/36) libretro: accept every cheat format, and apply RAM-write cheats | open since 2026-10-08 |
 | [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | [#128](https://github.com/anthropics/claude-code-security-review/pull/128) fix: use configured model in validate_api_access instead of retired claude-3-5-haiku | open since 2026-08-29 |
-| [drcursor/HushScribe](https://github.com/drcursor/HushScribe) | [#5](https://github.com/drcursor/HushScribe/pull/5) Surface system-audio capture failures instead of swallowing them | open since 2026-08-27 |
 <!-- upstream-ledger:end -->
 
 ## Writing
